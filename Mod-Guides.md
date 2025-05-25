@@ -33,13 +33,15 @@ This means you can stack a *large amount* of any of the *63 unique item types*.
 As soon as you try to put a 64th item type in, you won't be able to.
 
 ### Which Glyphstone to Use
+
 Crafting the Gems (comparable to crafting glyphs in RS) is more complex due to how their storage works.
 
 We recommend starting with the *Arcane Resonant Glyphstones (4k)* for storing most of your items while getting the most out of your resources.
 
 If you find you have a large amount of some items, consider storing them in a *functional storage drawer* or making the larger glyphstones!
 
-## Making an AE2 system",
+## Making an AE2 system
+
 "images": ["hexhaven:textures/faq/mods/simple_ae2.png"],
 "text": "Picture of a simple AE2 Setup
 
