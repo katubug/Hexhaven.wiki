@@ -8,7 +8,7 @@
 
 ## Blessbane
 
-While the name **Blessbane** encompasses the entire space through the portal, **Blessbane** really is the initial village area, from the [first ever Blessbane event](https://github.com/katubug/Hexhaven/wiki/Blessbane#blessbane_2023). This space was created by the **Server** after [The Researcher](https://github.com/katubug/Hexhaven/wiki/Blessbane#researcher) broke in, in an attempt to find the truth behind the death of The Heart of Hexhaven.
+While the name **Blessbane** encompasses the entire space through the portal, **Blessbane** really is the initial village area, from the [first ever Blessbane event](https://github.com/katubug/Hexhaven/wiki/Blessbane#blessbane-2023). This space was created by the **Server** after [The Researcher](https://github.com/katubug/Hexhaven/wiki/Blessbane#the-researcher) broke in, in an attempt to find the truth behind the death of The Heart of Hexhaven.
 
 "title": "The Village",
 "images": ["hexhaven:textures/faq/blessbane/village.png"],
@@ -20,7 +20,7 @@ In the year 2023, Hexhaven experienced a lull in membership. $(l:economy/hexhave
 
 This initial season was focused on the revival of the true Heart of Hexhaven, requiring Golden Apples to complete. This marked the first $(l:economy/heart_revive)Revival Event$(), requiring 100,000 Golden Apples to complete and push back the creeping influence of **Blessbane**.$(br2)The initial concept of **Blessbane** was a parasitic alternate universe that sought to pry its roots into the Hexhaven community and siphon away all magic and life in the world.
 
-Within this season, [Minigames](https://github.com/katubug/Hexhaven/wiki/Blessbane#minigames) were provided for easy and fun prizes of tickets which could then be exchanged into Golden Apples and other prizes.$(br2)In addition to Minigames, other sources of Golden Apples were scattered loot chests, but players soon discovered something else among the apples... a series of journals left by an individual known as [The Researcher](https://github.com/katubug/Hexhaven/wiki/Blessbane#researcher). This Hexhaven resident dedicated his research and time to discovering the origin of Hexhaven's sickness and initially opened the portal to **Blessbane**.
+Within this season, [Minigames](https://github.com/katubug/Hexhaven/wiki/Blessbane#minigames) were provided for easy and fun prizes of tickets which could then be exchanged into Golden Apples and other prizes.$(br2)In addition to Minigames, other sources of Golden Apples were scattered loot chests, but players soon discovered something else among the apples... a series of journals left by an individual known as [The Researcher](https://github.com/katubug/Hexhaven/wiki/Blessbane#the-researcher). This Hexhaven resident dedicated his research and time to discovering the origin of Hexhaven's sickness and initially opened the portal to **Blessbane**.
 
 During the season, The Heart of Hexhaven appeared dead and lifeless, while [The Root](https://github.com/katubug/Hexhaven/wiki/Blessbane#root) **Blessbane's** tree, was lush and teeming with life, magical archwood energy coursing through its trunk.$(br2)The finale of the event caused a permenant severence between The Heart and The Root, with **Blessbane** no longer having a source of energy from Hexhaven. The husk of The Root remains among the empty streets of **Blessbane**.
 
@@ -51,11 +51,11 @@ Not much is known about this individual, just the 13 recorded journals left behi
 
 ## The Root
 
-This tall tree in the center of **Blessbane** may remind you slightly of the tree that inhabits Hexhaven. Despite its dendritic form, this is actually a taproot, **Blessbane’s§r original and primary connection to Hexhaven. The Root has since been severed, leaving its decaying corpse standing here, but **Blessbane** has found new and inventive ways to sneak back into Hexhaven.
+This tall tree in the center of **Blessbane** may remind you slightly of the tree that inhabits Hexhaven. Despite its dendritic form, this is actually a taproot, **Blessbane’s** original and primary connection to Hexhaven. The Root has since been severed, leaving its decaying corpse standing here, but **Blessbane** has found new and inventive ways to sneak back into Hexhaven.
 
 "title": "The Root",
 "images": ["hexhaven:textures/faq/blessbane/root.png"],
-"text": "*Seems to be a space to submit my tickets from (https://github.com/katubug/Hexhaven/wiki/Blessbane#minigames)games...$(/l)*
+"text": "*Seems to be a space to submit my tickets from [games...](https://github.com/katubug/Hexhaven/wiki/Blessbane#minigames)*
 
 ## Minigames
 
