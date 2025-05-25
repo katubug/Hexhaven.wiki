@@ -4,7 +4,7 @@ Modded Minecraft can be confusing and overwhelming to learn.$(br2)Here are some 
 
 # Applied Energistics 2 - AE2
 
-Applied Energistics 2 is a storage mod.$(br2)In Cottage Witch, we have $(l)heavily$() modified the recipes and gameplay surrounding AE2 to make it more thematic and accessible for all skill levels. {Curseforge Page}(https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
+Applied Energistics 2 is a storage mod.$(br2)In Cottage Witch, we have $(l)heavily$() modified the recipes and gameplay surrounding AE2 to make it more thematic and accessible for all skill levels. [Curseforge Page](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2).
 
 This section of the FAQ book is meant to be used in conjunction with the $(#8b32a8)quests$() under the $(#cbcc50)storage section$().$(br2)If something doesn't quite make sense, make sure to look in $(l:patchouli:mods/jei)JEI$() and/or the $(#8b32a8)quest book$()!$(br2)AE2 is very similar to Refined Storage. Some blocks have direct equivalents, but there are differences."
 
