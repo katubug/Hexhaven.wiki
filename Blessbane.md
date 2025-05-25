@@ -26,7 +26,7 @@ During the season, The Heart of Hexhaven appeared dead and lifeless, while [The 
 
 ## Blessbane 2024
 
-Our beloved Mayor has gone missing! You must head into **Blessbane** and seek out [The Labyrinth](#labyrinth) where the mayor must be. Reports of distant croaking and faint ribbits were heard from [the center of the labyrinth](#center), one of the most dangerous places in **Blessbane**.
+Our beloved Mayor has gone missing! You must head into **Blessbane** and seek out [The Labyrinth](#the-labyrinth) where the mayor must be. Reports of distant croaking and faint ribbits were heard from [the center of the labyrinth](#center), one of the most dangerous places in **Blessbane**.
 
 "title": "Season 2024",
 "images": ["hexhaven:textures/faq/blessbane/2024.png"],
