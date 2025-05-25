@@ -1,5 +1,3 @@
-## The Economy
-
 This is a short guide to the economy here on Hexhaven.
 
 Our society here does not have scarcity or needs, so the currency is just to enrich player interactions.
@@ -12,18 +10,18 @@ Lunar, Solar, and Arcane coins are the server's official currency. One Arcane is
 
 ## Earning Lunar
 
-Money exists on Hexhaven for a simple reason: $(l)to have fun$().
+Money exists on Hexhaven for a simple reason: *to have fun*.
 
 Outside of shop ownership and your Universal Basic Income, there are many ways to earn and spend coins!
 
 Here's just a few ways:
-$(li)Feed The Heart a golden apple when her lights have gone down
-$(li)Facilitate one-on-one trades with other players
-$(li)Exchange coins for services like fetch quests and manual labour
+* Feed The Heart a golden apple when her lights have gone down
+* Facilitate one-on-one trades with other players
+* Exchange coins for services like fetch quests and manual labour
 
-$(li)Open a minigame and charge a small fee to play
-$(li)Lean into the roleplay aspect and open a donation charity or subscription service
-$(li)Start a cult and require a tithe
+* Open a minigame and charge a small fee to play
+* Lean into the roleplay aspect and open a donation charity or subscription service
+* Start a cult and require a tithe
 
 ## Hexhaven Heart
 
