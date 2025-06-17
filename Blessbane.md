@@ -36,9 +36,8 @@ The finale of the event caused a permenant severence between The Heart and The R
 
 Our beloved Mayor has gone missing! You must head into **Blessbane** and seek out [The Labyrinth](#the-labyrinth) where the mayor must be. Reports of distant croaking and faint ribbits were heard from [the center of the labyrinth](#center), one of the most dangerous places in **Blessbane**.
 
-"title": "Season 2024",
-"images": ["hexhaven:textures/faq/blessbane/2024.png"],
-"text": "*Oh no! The mayor is missing! Are you able to find him?*
+![](https://github.com/katubug/Hexhaven/blob/main/blessbane/2024.png)
+*Oh no! The mayor is missing! Are you able to find him?*
 
 ## The Labyrinth
 
