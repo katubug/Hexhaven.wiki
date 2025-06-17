@@ -8,7 +8,7 @@ Here are some simple guides to help you along the way!
 
 Applied Energistics 2 is a storage mod.
 
-In Cottage Witch, we have *heavily* modified the recipes and gameplay surrounding AE2 to make it more thematic and accessible for all skill levels. {Curseforge Page}(https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
+In Cottage Witch, we have *heavily* modified the recipes and gameplay surrounding AE2 to make it more thematic and accessible for all skill levels. [Curseforge Page](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
 
 This section of the FAQ book is meant to be used in conjunction with the **quests** under the **storage section**.
 
